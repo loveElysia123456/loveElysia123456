@@ -1,13 +1,22 @@
 # loveElysia · 项目下载
 
+## Windows 桌宠
+
+**白色大肥龙 · WhiteDragon**  
+Windows 10/11（x64）便携桌宠，支持拖拽、贴边探头和挂沿彩蛋。发行包内含离线纯桌宠版和带 ChatGPT 启动入口的快捷聊天版。
+
+[项目与使用说明](https://github.com/loveElysia123456/WhiteDragon-Desktop-Pet) · **[下载 v0.6.2 ZIP](https://github.com/loveElysia123456/WhiteDragon-Desktop-Pet/releases/download/v0.6.2/WhiteDragon-v0.6.2.zip)** · [版本说明](https://github.com/loveElysia123456/WhiteDragon-Desktop-Pet/releases/tag/v0.6.2)
+
 ## 安卓资源
 
-小米 13 Pro HBM 亮度限幅模块，提供 LSPosed 版与独立版。
+**小米 13 Pro · HBM 亮度限幅**  
+面向小米 13 Pro（nuwa）国产替换屏，提供 LSPosed 版和独立版。
 
-**[打开 Android Resources](https://github.com/loveElysia123456/Android-Resources)**
+**[模块下载与安装说明](https://github.com/loveElysia123456/Android-Resources)**
 
 ## 飞牛 fnOS 应用
 
-GyroView 全景素材查看器，用浏览器查看飞牛 NAS 上的影石 INSV 原片和 LRV 预览。
+**GyroView · 全景素材查看器**  
+在浏览器里查看飞牛 NAS 上的影石 INSV 原片和 LRV 预览。
 
 **[打开 GyroView 项目页](https://github.com/loveElysia123456/loveElysia123456/tree/main/gyroview)** · [下载 v1.0.1 FPK](https://github.com/loveElysia123456/loveElysia123456/raw/refs/heads/main/gyroview/v1.0.1/gyroview-fnos-v1.0.1.fpk)
