@@ -14,6 +14,11 @@ Windows 10/11（x64）便携桌宠，支持拖拽、贴边探头和挂沿彩蛋�
 
 **[模块下载与安装说明](https://github.com/loveElysia123456/Android-Resources)**
 
+**步步高 S5 / S5C · H7000 设备树**  
+LineageOS 19.1（Android 12L）已验证开机的源码基线，面向 ROM 开发者，编译需要自行补齐匹配的预编译依赖。
+
+**[设备树源码与编译说明](https://github.com/loveElysia123456/android_device_eebbk_H7000)**
+
 ## 飞牛 fnOS 应用
 
 **GyroView · 全景素材查看器**  
