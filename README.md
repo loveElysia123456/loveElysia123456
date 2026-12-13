@@ -5,7 +5,7 @@
 **白色大肥龙 · WhiteDragon**  
 Windows 10/11（x64）便携桌宠，支持拖拽、贴边探头和挂沿彩蛋。发行包内含离线纯桌宠版和带 ChatGPT 启动入口的快捷聊天版。
 
-[项目与使用说明](https://github.com/loveElysia123456/WhiteDragon-Desktop-Pet) · **[下载 v0.6.2 ZIP](https://github.com/loveElysia123456/WhiteDragon-Desktop-Pet/releases/download/v0.6.2/WhiteDragon-v0.6.2.zip)** · [版本说明](https://github.com/loveElysia123456/WhiteDragon-Desktop-Pet/releases/tag/v0.6.2)
+[项目与使用说明](https://github.com/loveElysia123456/WhiteDragon-Desktop-Pet) · **[下载最新版／版本说明](https://github.com/loveElysia123456/WhiteDragon-Desktop-Pet/releases/latest)**
 
 ## 安卓资源
 
