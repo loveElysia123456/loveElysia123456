@@ -24,4 +24,4 @@ LineageOS 19.1（Android 12L）已验证开机的源码基线，面向 ROM 开�
 **GyroView · 全景素材查看器**  
 在浏览器里查看飞牛 NAS 上的影石 INSV 原片和 LRV 预览。
 
-**[打开 GyroView 项目页](https://github.com/loveElysia123456/fnOS-Apps)** · [x86_64 v1.0.1](https://github.com/loveElysia123456/fnOS-Apps/releases/download/gyroview-v1.0.1/gyroview-fnos-v1.0.1.fpk) · [ARM v0.1.0 测试版](https://github.com/loveElysia123456/fnOS-Apps/releases/download/gyroview-v1.0.1/gyroview-fnos-v0.1.0-arm-test.fpk)
+**[打开 GyroView 项目页](https://github.com/loveElysia123456/fnOS-Apps)** · [x86_64 V2.0.0](https://github.com/loveElysia123456/fnOS-Apps/releases/download/gyroview-v2.0.0/gyroview-fnos-v2.0.0.fpk) · [ARM V2.0.0](https://github.com/loveElysia123456/fnOS-Apps/releases/download/gyroview-v2.0.0/gyroview-fnos-v2.0.0-arm.fpk)
