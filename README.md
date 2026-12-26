@@ -12,7 +12,7 @@ Windows 10/11（x64）便携桌宠，支持拖拽、贴边探头和挂沿彩蛋�
 **轻拼 Pad · 平板中文输入法**  
 适用于 Android 9 及以上的 ARM64 平板，支持分体键盘、拼音、笔画、手写和本地普通话听写。
 
-**[下载 v0.1.13 测试版 APK](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v0.1.13/QingPin-Pad-0.1.13-arm64.apk)** · [配套源码](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v0.1.13/QingPin-Pad-0.1.13-source.zip) · [项目说明](https://github.com/loveElysia123456/QingPin-Pad) · [历史版本](https://github.com/loveElysia123456/QingPin-Pad#历史版本)
+**[下载 v0.1.14 测试版 APK](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v0.1.14/QingPin-Pad-0.1.14-arm64.apk)** · [配套源码](https://github.com/loveElysia123456/QingPin-Pad/releases/download/v0.1.14/QingPin-Pad-0.1.14-source.zip) · [项目说明](https://github.com/loveElysia123456/QingPin-Pad) · [历史版本](https://github.com/loveElysia123456/QingPin-Pad#历史版本)
 
 **小米 13 Pro · HBM 亮度限幅**  
 面向小米 13 Pro（nuwa）国产替换屏，提供 LSPosed 版和独立版。
