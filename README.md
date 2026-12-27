@@ -35,3 +35,7 @@ Linux 4.4.153-perf（ARM64），提供标准内核和集成 SukiSU Nova 的内�
 在浏览器里查看飞牛 NAS 上的影石 INSV 原片和 LRV 预览。
 
 **[打开 GyroView 项目页](https://github.com/loveElysia123456/fnOS-Apps)** · [x86_64 V2.0.0](https://github.com/loveElysia123456/fnOS-Apps/releases/download/gyroview-v2.0.0/gyroview-fnos-v2.0.0.fpk) · [ARM V2.0.0](https://github.com/loveElysia123456/fnOS-Apps/releases/download/gyroview-v2.0.0/gyroview-fnos-v2.0.0-arm.fpk)
+
+## 许可证
+
+本仓库的原创内容采用 [GNU GPL v3.0](LICENSE)。各项目的代码、安装包和第三方素材以对应项目及文件中的许可声明为准。
